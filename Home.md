@@ -1,0 +1,14 @@
+# Welcome to the CRM wiki!
+
+🏢 CRM é um site de criação de campanhas personalizadas.
+
+1. 📄 [Descrição]()
+
+2. 📈 [Diagrama de Atividades]()
+
+3. ⛁ [Modelagem do Banco de Dados]()
+
+4. 🔐 [Autenticação e Área Restrita]()
+
+9. 🤝 [Mantenedores]()
+
