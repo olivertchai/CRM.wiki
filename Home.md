@@ -2,7 +2,7 @@
 
 🏢 CRM é um site de criação de campanhas personalizadas.
 
-1. 📄 [Descrição]()
+1. 📄 [Descrição](https://github.com/olivertchai/CRM/wiki/1.-Descri%C3%A7%C3%A3o)
 
 2. 📈 [Diagrama de Atividades]()
 
