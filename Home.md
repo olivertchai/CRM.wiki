@@ -4,7 +4,7 @@
 
 1. 📄 [Descrição](https://github.com/olivertchai/CRM/wiki/1.-Descri%C3%A7%C3%A3o)
 
-2. 📈 [Diagrama de Atividades]()
+2. 📈 [Diagrama de Atividades](https://github.com/olivertchai/CRM/wiki/2%E2%80%90-Diagramas-de-Atividades)
 
 3. ⛁ [Modelagem do Banco de Dados]()
 
