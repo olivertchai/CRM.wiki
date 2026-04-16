@@ -1,0 +1,56 @@
+# Sobre o Modelo do Banco
+
+Este banco de dados foi projetado com uma arquitetura que utiliza uma estrutura relacional que organiza as informações de maneira lógica e estruturada da seguinte maneira: 
+* O bd guarda as informações criadas das campanhas e de quem a criou, e tamém salva as informações durante o seu período de monitoramenta da divulgação.
+* Guarda as informações dos usuários do sistema, como também o seu cargo.
+* Guarda os dados dos clientes que vai ser base de segmentação de perfis de possíveis leads para a divulgação da campanha.
+
+### campaigns: 
+* Tabela que guardará cada registro e responsável por ser a base de informações que utilizaremos para retornar os resultados de performance de cada campanha.
+
+### campaigns_profiles: 
+* Tabela que representa a relação de N:N das tabelas de perfis de leads e campanhas, já que uma campanha pode estar associado a mais de um perfil e um perfil pode estar associado a mais de uma campanha.
+
+### profile_leads: 
+* Tabela que armazena os tipos de perfis leads, esse perfil de lead criado será definido pelo próprio usuário, com uma série de critérios pertinentes para a campanha destinada, como: faixa etária, gênero, histórico de compras, visitas na loja.
+
+### users: 
+* Armazena os dados dos usuários que interagem com o sistema. Cada usuário está associado a uma entidade e possui um cargo (role) específico — admin, marketing manager — que define seu nível de permissão.
+
+### clients: 
+* Tabela reposnsável por guardar as informações dos clientes do BD da empresa para geração a geração de leads e coleta de dados para os resultados da tela de performance da campanha.
+
+### address: 
+* Funciona como uma extensão da tabela de clientes, permitindo guardar de maneira mais organizada as informações como de endereço dos clientes.
+
+### purchase_history: 
+* Funciona como uma extensão da tabela de clientes, permitindo guardar de maneira mais organizada as informações como do histórico de compra dos clientes.
+
+# Análise de Relacionamentos e Cardinalidade
+A cardinalidade define "quantos" registros de uma tabela podem se relacionar com "quantos" de outra. Usamos a notação (1) para "um" e (N) para "muitos".
+
+### 🏢 campaigns ↔️ profile_leads
+* Cardinalidade: N:N (Muitos para Muitos)
+
+* Descrição: Muitas campanhas (N) pode estar associada a (N) perfis e vice e versa.
+
+### campaigns ↔️ users
+* Cardinalidade: 1:N (Um para Muitos)
+
+* Descrição: Uma campanha pode estar associada a (N) Usuários.
+
+### clients ↔️ profile_leads
+* Cardinalidade: 1:N (Um para Muitos)
+
+* Descrição: Um cliente (1) pode estar associada (N) perfis de leads.
+
+### clients ↔️ address
+* Cardinalidade: 1:1 (Um para Um)
+* Descrição: Uma cliente (1) pode estar associado a (1) endereço.
+
+### clients ↔️ purchase_history
+* Cardinalidade: 1:1 (Um para Um)
+* Descrição: Uma cliente (1) pode estar associado a (1) historico de compras.
+
+<img width="818" height="477" alt="Untitled Diagram_2026-04-16T16_41_46 357Z" src="https://github.com/user-attachments/assets/3082c4da-4d9b-44e0-aa87-80a1bc51659d" />
+
