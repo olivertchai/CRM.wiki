@@ -52,5 +52,83 @@ A cardinalidade define "quantos" registros de uma tabela podem se relacionar com
 * Cardinalidade: 1:1 (Um para Um)
 * Descrição: Uma cliente (1) pode estar associado a (1) historico de compras.
 
-<img width="818" height="477" alt="Untitled Diagram_2026-04-16T16_41_46 357Z" src="https://github.com/user-attachments/assets/3082c4da-4d9b-44e0-aa87-80a1bc51659d" />
+
+## Database Diagram
+
+```mermaid
+erDiagram
+	profile_lead ||--o{ campaigns_profiles : references
+	campaigns_profiles }o--|| campaigns : references
+	profile_lead ||--o{ campaigns : references
+	user }o--|| campaigns : references
+	clients ||--|| address : references
+	clients ||--|| purchase_history : references
+	profile_lead }o--|| clients : references
+
+	profile_lead {
+		SERIAL id
+		VARCHAR(255) name
+		TEXT description
+		INTEGER age_group
+		INTEGER purchase_history
+		INTEGER lead_id
+	}
+
+	campaigns {
+		SERIAL id
+		VARCHAR(255) title
+		TEXT description
+		DATE start_date
+		DATE final_date
+		VARCHAR(255) category
+		INTEGER number_sales_made
+		INTEGER financial_revenue
+		INTEGER cost_price
+		VARCHAR(255) path_image
+		INTEGER profile_lead_id
+		INTEGER user_id
+	}
+
+	campaigns_profiles {
+		SERIAL id
+		INTEGER campaign_id
+		INTEGER profile_lead_id
+	}
+
+	purchase_history {
+		SERIAL id
+		INTEGER total_purchase
+		INTEGER average_purchase
+		DATE last_purchase
+	}
+
+	user {
+		SERIAL id
+		VARCHAR(255) name
+		VARCHAR(255) email
+		GENDER gender
+		ROLES role
+		VARCHAR(255) hash_password
+	}
+
+	clients {
+		SERIAL id
+		VARCHAR(255) name
+		VARCHAR(255) email
+		VARCHAR(255) telephone
+		GENDER gender
+		DATE birth
+		VARCHAR(255) marital_status
+		INTEGER address_id
+		INTEGER purchase_history_id
+	}
+
+	address {
+		SERIAL id
+		VARCHAR(255) street
+		VARCHAR(255) neighborhood
+		VARCHAR(255) city
+		VARCHAR(255) state
+	}
+```
 
