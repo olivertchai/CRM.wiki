@@ -29,7 +29,7 @@ Este banco de dados foi projetado com uma arquitetura que utiliza uma estrutura 
 # Análise de Relacionamentos e Cardinalidade
 A cardinalidade define "quantos" registros de uma tabela podem se relacionar com "quantos" de outra. Usamos a notação (1) para "um" e (N) para "muitos".
 
-### 🏢 campaigns ↔️ profile_leads
+### campaigns ↔️ profile_leads
 * Cardinalidade: N:N (Muitos para Muitos)
 
 * Descrição: Muitas campanhas (N) pode estar associada a (N) perfis e vice e versa.
