@@ -1,6 +1,8 @@
 # Sobre o Modelo do Banco
 #### [Link do Modelo Conceitual do BD](https://dbdiagram.io/d/Copy-of-Copy-of-Copy-of-Untitled-Diagram-69e52335a5db712fe58e689a)
 
+#### [Link do vídeo](https://youtu.be/DoJeoq80uCA)
+
 Este banco de dados foi projetado com uma arquitetura que utiliza uma estrutura relacional que organiza as informações de maneira lógica e estruturada da seguinte maneira: 
 * O bd guarda as informações criadas das campanhas e de quem a criou, e tamém salva as informações durante o seu período de monitoramenta da divulgação.
 * Guarda as informações dos usuários do sistema, como também o seu cargo.
