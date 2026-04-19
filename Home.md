@@ -6,7 +6,7 @@
 
 2. 📈 [Diagrama de Atividades](https://github.com/olivertchai/CRM/wiki/2%E2%80%90-Diagramas-de-Atividades)
 
-3. ⛁ [Modelagem do Banco de Dados]()
+3. ⛁ [Modelagem do Banco de Dados](https://github.com/olivertchai/CRM/wiki/3%E2%80%90-Modelo-Conceitual-do-BD)
 
 4. 🔐 [Autenticação e Área Restrita]()
 
