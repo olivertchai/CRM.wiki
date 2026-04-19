@@ -58,15 +58,20 @@ A cardinalidade define "quantos" registros de uma tabela podem se relacionar com
 
 ```mermaid
 erDiagram
-	profiles_leads ||--o{ campaigns_profiles : references
+	campaigns_profiles }o--|| profiles_leads : references
 	campaigns_profiles }o--|| campaigns : references
-	users }o--|| campaigns : references
-	clients ||--o{ address : references
+	campaigns }o--|| users : references
+	clients }o--|| address : references
 	clients ||--|| purchases_history : references
 	clients_profiles }o--|| clients : references
 	clients_profiles }o--|| profiles_leads : references
 	leads_monitoring }o--|| campaigns : references
-	clients ||--o{ leads_monitoring : references
+	leads_monitoring }o--|| clients : references
+	sales }o--|| products : references
+	sales }o--|| campaigns : references
+	sales }o--|| clients : references
+	sales ||--|| purchases_history : references
+	purchases_history }o--|| sales : references
 
 	profiles_leads {
 		SERIAL id
@@ -101,6 +106,7 @@ erDiagram
 		INTEGER total_purchase
 		INTEGER average_purchase
 		DATE last_purchase
+		INTEGER sale
 	}
 
 	users {
@@ -133,16 +139,32 @@ erDiagram
 	}
 
 	leads_monitoring {
-		INTEGER id
+		SERIAL id
 		VARCHAR(255) telephone
 		INTEGER campaign_id
 		INTEGER client_id
+		STATUS status
+		DATE conversion_date
 	}
 
 	clients_profiles {
-		INTEGER id
+		SERIAL id
 		INTEGER profile_lead_id
 		INTEGER client_id
 	}
-```
 
+	products {
+		SERIAL id
+		VARCHAR(255) name
+		INTEGER price
+	}
+
+	sales {
+		SERIAL id
+		DATE sale_date
+		INTEGER amount
+		INTEGER product_id
+		INTEGER campaign_id
+		INTEGER client_id
+	}
+```
