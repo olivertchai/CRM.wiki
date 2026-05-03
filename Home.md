@@ -8,7 +8,7 @@
 
 3. ⛁ [Modelagem do Banco de Dados](https://github.com/olivertchai/CRM/wiki/3%E2%80%90-Modelo-Conceitual-do-BD)
 
-4. 🔐 [Autenticação e Área Restrita]()
+4. 🔐 [Autenticação e Área Restrita](https://github.com/olivertchai/CRM/wiki/4.-Autentica%C3%A7%C3%A3o-e-%C3%81rea-Restrita)
 
 9. 🤝 [Mantenedores](https://github.com/olivertchai/CRM/wiki/9.-Mantenedores)
 
