@@ -10,5 +10,7 @@
 
 4. 🔐 [Autenticação e Área Restrita](https://github.com/olivertchai/CRM/wiki/4.-Autentica%C3%A7%C3%A3o-e-%C3%81rea-Restrita)
 
+5. :1st_place_medal:  [CRUD](https://github.com/olivertchai/CRM/wiki/5.-CRUD-Campanhas)
+
 9. 🤝 [Mantenedores](https://github.com/olivertchai/CRM/wiki/9.-Mantenedores)
 
