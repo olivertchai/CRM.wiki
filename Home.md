@@ -12,5 +12,7 @@
 
 5. :1st_place_medal:  [CRUD](https://github.com/olivertchai/CRM/wiki/5.-CRUD-Campanhas)
 
+6. [Imagem Nx1](https://github.com/olivertchai/CRM/wiki/6.-Imagens-Arquivos-(1xN))
+
 9. 🤝 [Mantenedores](https://github.com/olivertchai/CRM/wiki/9.-Mantenedores)
 
